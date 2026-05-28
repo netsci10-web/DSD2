@@ -1,0 +1,6 @@
+{
+  "name": "DSD 천체 관측 대시보드",
+  "description": "진정한 밤하늘의 어둠(Deep Sky Darkness)을 계산하고 달 위상 및 기상 통합 정보를 예보하는 프리미엄 천체 관측 대시보드",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
